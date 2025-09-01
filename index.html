@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="centerCalc">
+        <div class="calc">
+            <div class="divDisplay">
+                <input type="text" class="display" id="display"></input>
+            </div>
+            <div class="board">
+                <div>
+                    <div class="buttonNumber" id="buttons">
+                        <button value=1 onclick="getValue(this.value)">1</button>
+                        <button value=2 onclick="getValue(this.value)">2</button>
+                        <button value=3 onclick="getValue(this.value)">3</button>
+                        <button value=4 onclick="getValue(this.value)">4</button>
+                        <button value=5 onclick="getValue(this.value)">5</button>
+                        <button value=6 onclick="getValue(this.value)">6</button>
+                        <button value=7 onclick="getValue(this.value)">7</button>
+                        <button value=8 onclick="getValue(this.value)">8</button>
+                        <button value=9 onclick="getValue(this.value)">9</button>
+                        
+                    </div>
+                    <div class="zero">
+                        <button value=0 onclick="getValue(this.value)">0</button>
+                    </div>
+                </div>
+                <div class="simbols">
+                    <button value=- onclick="getValue(this.value)">-</button>
+                    <button value=+ onclick="getValue(this.value)">+</button>
+                    <button value=. onclick="getValue(this.value)">.</button>
+                    <button onclick="calcular()">=</button>
+
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+
+    </div>
+
+</body>
+
+</html>
